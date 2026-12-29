@@ -60,6 +60,14 @@ Features marked **EXP** are in the build but not fully confirmed in the game yet
 - 320 vehicles in 15 classes
 - Saved vehicles keep parts, paint, stance, plate and placed parts
 
+## Features in development
+
+These are not in the mod yet.
+
+- Add-on support
+- Theme importing
+- Multiplayer support
+
 ## Pictures
 
 | | |
