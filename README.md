@@ -116,9 +116,10 @@ These are not in the mod yet.
 
 | | |
 |---|---|
-| ![Lifted pickup towing a monster truck on a lowboy](images/oversize-lowboy.webp) **Oversize trailers** | ![Buggy towing a supercar on a car trailer](images/trailer-any-vehicle.webp) **Any trailer, any vehicle** |
-| ![Muscle car with its nose raised on hydraulics](images/hydraulics.webp) **Custom hydraulics** | ![Coupe with a glowing teal headlight ring](images/led-headlights.webp) **Custom LED headlights** |
-| ![Bison on a tall chassis with a loose bash bar beside it](images/spooner.webp) **Spooner Mode** | ![Armored muscle car with spikes and a roof rack](images/wasteland.webp) **Wasteland kits** |
+| ![Lifted pickup towing a monster truck on a lowboy](images/oversize-lowboy.jpg) | ![Buggy towing a supercar on a car trailer](images/trailer-any-vehicle.jpg) |
+| ![Muscle car with its nose raised on hydraulics](images/hydraulics.jpg) | ![Coupe with a glowing teal headlight ring](images/led-headlights.jpg) |
+| ![Bison on a tall chassis with a loose bash bar beside it](images/spooner.jpg) | ![Armored muscle car with spikes and a roof rack](images/wasteland.jpg) |
+| ![Lifted Bison crab walking and turning with all four wheels](images/all-wheel-steering.jpg) | ![Red truck camper on a lifted Bison at the beach](images/truck-camper.jpg) |
 
 ## Requirements
 
