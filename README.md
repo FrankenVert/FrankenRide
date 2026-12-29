@@ -1,0 +1,63 @@
+# FrankenRide
+
+**Build the truck the dealership wouldn't. Or the game.**
+
+FrankenRide is a free mod shop for GTA VI story mode. Swap any part, drop it or lift it, bolt on tracks, load the trailer, and save the whole rig for next time.
+
+**v1.0 beta is not released yet.** Follow along on Discord.
+
+[Website](https://frankenride.gg) · [Discord](https://discord.gg/8ShpBBzwDh)
+
+![The FrankenRide menu beside a lifted Bison and a bus on triangle tracks](images/hero.jpg)
+
+## What you can do
+
+Features marked **EXP** are in the build but not fully confirmed in the game yet.
+
+### Mod Shop and live previews
+- 23,300 named parts across 231 kinds, shown on your vehicle as you scroll
+- Paint shades, finishes and a color picker with hex codes
+- The game's own rims and tires, plus FrankenRide's (EXP)
+- Underglow, wheel well, headlight and roof bar lights (EXP)
+- Spooner Mode: up to 120 loose parts placed by hand (EXP)
+
+### Offroad and track drive
+- Own lift kit models made for 184 vehicles (EXP)
+- SEMA 4x4, SEMA 6x6 and Monster Max show chassis (EXP)
+- Triangle track units, Track Climb and Crawl Mode (EXP)
+
+### Stance and suspension
+- Ride height, camber, offset, wheel width and wheel spacing
+- Air ride and corner-by-corner hydraulics (EXP)
+
+### Trailers and spawner
+- Any trailer on any vehicle, with several vehicles on one deck
+- 320 vehicles in 15 classes
+- Saved vehicles keep parts, paint, stance, plate and placed parts
+
+## Pictures
+
+| | |
+|---|---|
+| ![Lifted pickup towing a monster truck on a lowboy](images/oversize-lowboy.webp) **Oversize trailers** | ![Buggy towing a supercar on a car trailer](images/trailer-any-vehicle.webp) **Any trailer, any vehicle** |
+| ![Muscle car with its nose raised on hydraulics](images/hydraulics.webp) **Custom hydraulics** | ![Coupe with a glowing teal headlight ring](images/led-headlights.webp) **Custom LED headlights** |
+| ![Bison on a tall chassis with a loose bash bar beside it](images/spooner.webp) **Spooner Mode** | ![Armored muscle car with spikes and a roof rack](images/wasteland.webp) **Wasteland kits** |
+
+## Requirements
+
+- GTA VI story mode, Xbox Series build 1.0.2.1, offline
+- VISE 1.2.0
+- Windows 10 or 11, 64-bit
+- Optional: Kerosene 0.13.5 or newer, for engine sound swaps
+
+Tried on vodka-rdna. Other launchers with VISE are experimental.
+
+## Credits
+
+- [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT): part, vehicle and object lists
+- [RubbleRollback](https://github.com/BJ-Hawk/RubbleRollback) by BJ-Hawk (GPL-3.0): moving flatbeds
+- [gtadb.org](https://map.gtadb.org) (CC BY 4.0): teleport places
+
+---
+
+A fan project for offline, single-player story mode. It never touches online play. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
