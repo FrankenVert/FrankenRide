@@ -6,7 +6,7 @@ FrankenRide is a free mod shop for GTA VI story mode. Swap any part, drop it or 
 
 **v1.0 beta is not released yet.** Follow along on Discord.
 
-[Website](https://frankenride.gg) · [Discord](https://discord.gg/8ShpBBzwDh)
+[frankenride.gg](https://frankenride.gg) · [Discord](https://discord.gg/8ShpBBzwDh)
 
 ![The FrankenRide menu beside a lifted Bison and a bus on triangle tracks](images/hero.jpg)
 
