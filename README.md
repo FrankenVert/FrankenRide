@@ -10,6 +10,31 @@ FrankenRide is a free mod shop for GTA VI story mode. Swap any part, drop it or 
 
 ![The FrankenRide menu beside a lifted Bison and a bus on triangle tracks](images/hero.jpg)
 
+## Why is it so big?
+
+The download is about **1.5 GB**, and about **3.9 GB** unzipped. Most of that is new 3D models and textures that the game doesn't have.
+
+| What's inside | Unzipped size |
+|---|---|
+| FrankenRide's own vehicle parts | 1.2 GB |
+| Matte, anodized and chrome finishes for the show chassis | 0.8 GB |
+| Show chassis, monster trucks and the trophy truck | 0.8 GB |
+| Lift kits and off-road gear | 0.6 GB |
+| Menu themes, pictures and sounds | 0.25 GB |
+| Mad Max parts, wide body kits, rims and tires, lowboy trailer and track bus | 0.25 GB |
+
+### Turn your ride into a monster truck (EXP)
+Raise your own four-wheeled vehicle and put a Monster Max chassis under it, or a 4x4, 6x6 or track setup. Lift kits with moving links, shocks and axles go on too, along with skid plates that carry your name.
+
+### Or slam it and stance it
+Drop the ride height, push the wheels out, set the camber and fit wider wheels. Add air ride to air out when you park, or a wide body kit (EXP).
+
+### And more custom content
+- SEMA 4x4 and 6x6 show trucks, a trophy truck and a Monster Max (EXP)
+- Wide body kits for 33 vehicles and Mad Max builds for 12 cars (EXP)
+- FrankenRide's own rims and tires (EXP)
+- An extra-wide lowboy trailer for hauling monster trucks (EXP)
+
 ## What you can do
 
 Features marked **EXP** are in the build but not fully confirmed in the game yet.
