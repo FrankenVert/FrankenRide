@@ -37,7 +37,17 @@ Drop the ride height, push the wheels out, set the camber and fit wider wheels. 
 
 ## What you can do
 
-Features marked **EXP** are in the build but not fully confirmed in the game yet.
+This is a beta. Some features, marked **EXP** here and in the menu, are not fully confirmed in the game yet.
+
+### Custom camper with an interior
+- Fit FrankenRide's own camper to any truck
+- Walk inside: lights, fridge, bed and a working shower
+- Or set up a ground camp with a tent, chairs and a fire
+
+### Save whole rigs
+- Save the truck, its trailer and the load together, and spawn them as one
+- Builds keep parts, paint, stance, lights and placed parts
+- Export a build and send it to a friend
 
 ### Mod Shop and live previews
 - 23,300 named parts across 231 kinds, shown on your vehicle as you scroll
@@ -45,11 +55,17 @@ Features marked **EXP** are in the build but not fully confirmed in the game yet
 - The game's own rims and tires, plus FrankenRide's (EXP)
 - Underglow, wheel well, headlight and roof bar lights (EXP)
 - Spooner Mode: up to 120 loose parts placed by hand (EXP)
+- Parts of any vehicle on yours, plus 4,760 objects to build with
+- Custom plate text
 
 ### Offroad and track drive
 - Own lift kit models made for 184 vehicles (EXP)
 - SEMA 4x4, SEMA 6x6 and Monster Max show chassis (EXP)
 - Triangle track units, Track Climb and Crawl Mode (EXP)
+- All-wheel steering and Crab Walk
+- Winch: hook another vehicle, or pull yourself out of the mud
+- Your name cut through the skid plates, in your color
+- Controller hydraulics, anti-tip, and Trail, Mud, Rocks and Desert tunes
 
 ### Stance and suspension
 - Ride height, camber, offset, wheel width and wheel spacing
@@ -58,7 +74,35 @@ Features marked **EXP** are in the build but not fully confirmed in the game yet
 ### Trailers and spawner
 - Any trailer on any vehicle, with several vehicles on one deck
 - 320 vehicles in 15 classes
-- Saved vehicles keep parts, paint, stance, plate and placed parts
+- FrankenRide's own lowboy with ramps, straps and marked spots
+- Flatbed tow trucks with a bed that slides, tilts and winches a vehicle on
+- Adjustable hitch position, and trailers you can customize
+
+### Street
+- Air ride with its own key
+- Drift mode, line lock, 2-step launch and nitrous
+- 0-60, 60-130 and quarter mile timer
+- Exhaust pops and flames, gearbox and driving assists
+
+### Vehicle
+- Key fob, repair and flip, call your vehicle and auto drive
+- 214 engine sounds (needs Kerosene), siren and horn
+- Power, top speed, brake and grip sliders
+- Speedometer in mph or km/h
+
+### Player, people and world
+- God mode, wanted level, noclip, outfits, weapon loadouts and bullet types
+- Bodyguards, NPC inspector and items
+- Time, weather, rain, snow, traffic and 1,400 teleport places
+- Free camera with zoom and slow motion
+- Jetpack, bullet time, gravity gun, tornado and more toys
+- Call of Wildlife: nearby animals follow you
+
+### The menu itself
+- Four layouts, themes with moving banners, and a Theme Studio to make your own
+- Theme Store, paid with coins from the built-in 8-Bit Racer game
+- Chaos mode, where little people carry off the rows
+- Hide the menu from your recordings
 
 ## Features in development
 
