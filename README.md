@@ -145,6 +145,7 @@ None of this is in v1.0. It's what we're working on for later updates, and plans
 - GTA VI story mode, Xbox Series build 1.0.2.1, offline
 - VISE 1.2.2
 - Windows 10 or 11, 64-bit
+- Tested on an AMD Radeon RX 7900 XTX. Not tested on NVIDIA cards yet
 - Optional: Kerosene 0.13.5 or newer, for engine sound swaps
 
 ### Launchers we tried
