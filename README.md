@@ -1,12 +1,14 @@
 # FrankenRide
 
-**Build the truck the dealership wouldn't. Or the game.**
+**Bad ideas, bolted on properly.**
 
 FrankenRide is a free mod shop for GTA VI story mode. Swap any part, drop it or lift it, bolt on tracks, load the trailer, and save the whole rig for next time.
 
 **v1.0 beta is not released yet.** Follow along on Discord.
 
 [frankenride.gg](https://frankenride.gg) · [Discord](https://discord.gg/8ShpBBzwDh)
+
+![Blue wide body Buffalo beside a lifted Bison on tracks, with a bus on tracks behind them at sunset](images/trucks-and-car.jpg)
 
 ![The FrankenRide menu beside a lifted Bison and a bus on triangle tracks](images/hero.jpg)
 
@@ -28,6 +30,8 @@ Raise your own four-wheeled vehicle and put a Monster Max chassis under it, or a
 
 ### Or slam it and stance it
 Drop the ride height, push the wheels out, set the camber and fit wider wheels. Add air ride to air out when you park, or a wide body kit (EXP).
+
+![Blue wide body Buffalo with bolted fender flares, white wheels and strong camber](images/wide-body.jpg)
 
 ### And more custom content
 - SEMA 4x4 and 6x6 show trucks, a trophy truck and a Monster Max (EXP)
@@ -104,13 +108,28 @@ This is a beta. Some features, marked **EXP** here and in the menu, are not full
 - Chaos mode, where little people carry off the rows
 - Hide the menu from your recordings
 
-## Features in development
+## Coming soon
 
-These are not in the mod yet.
+None of this is in v1.0. It's what we're working on for later updates, and plans can change.
 
-- Add-on support
+**Built, waiting for a later update**
+- Studio cameras: suspension close-ups, wheel well, drone, auto-orbit and chase
+- 20 redrawn chaos characters, 8 menu borders and 6 kinds of particles
+- A new theme, Ember Ronin, plus redone Dune Rally and Downpour
+
+**Early tests**
+- Multiplayer: see a friend's build in your own story mode game. Two games on one PC can show each other's vehicle; playing over the internet doesn't work yet
+
+**Planned**
+- Workshop and add-ons: download extra kits, chassis and themes from the menu
 - Theme importing
-- Multiplayer support
+- Custom garages that keep your builds as you left them
+- Hydraulic and light routines to a beat
+- Exhaust stacks with smoke that follows the throttle
+- Show display with ropes and a placard
+- Tilting bed and front on show trucks
+- Your own text on the windshield and doors
+- Resizing and recoloring Spooner objects, within what each object allows
 
 ## Pictures
 
@@ -124,11 +143,18 @@ These are not in the mod yet.
 ## Requirements
 
 - GTA VI story mode, Xbox Series build 1.0.2.1, offline
-- VISE 1.2.0
+- VISE 1.2.2
 - Windows 10 or 11, 64-bit
 - Optional: Kerosene 0.13.5 or newer, for engine sound swaps
 
-Tried on vodka-rdna. Other launchers with VISE are experimental.
+### Launchers we tried
+
+| Launcher | Result |
+|---|---|
+| vodka-rdna | Tested. The launcher we build on |
+| vodka-continued 1.1.3 | Works, short test only |
+
+Other launchers with VISE are experimental.
 
 ## Credits
 
