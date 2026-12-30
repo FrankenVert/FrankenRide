@@ -4,7 +4,7 @@
 
 FrankenRide is a free mod shop for GTA VI story mode. Swap any part, drop it or lift it, bolt on tracks, load the trailer, and save the whole rig for next time.
 
-**v1.0 beta is not released yet.** Follow along on Discord.
+**[Download v1.0 beta](https://github.com/FrankenVert/FrankenRide/releases/latest)**. Unzip it, then follow README.txt inside.
 
 [frankenride.gg](https://frankenride.gg) · [Discord](https://discord.gg/8ShpBBzwDh)
 
