@@ -14,7 +14,7 @@ FrankenRide is a free mod shop for GTA VI story mode. Swap any part, drop it or 
 
 ## Why is it so big?
 
-The download is about **1.5 GB**, and about **3.9 GB** unzipped. Most of that is new 3D models and textures that the game doesn't have.
+The download is about **1.5 GB**, and about **3.8 GB** unzipped. Most of that is new 3D models and textures that the game doesn't have. No Rockstar models, textures or lists are in the download.
 
 | What's inside | Unzipped size |
 |---|---|
